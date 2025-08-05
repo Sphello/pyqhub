@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Class 9 | PYQ Hub</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    /* RESET + FONTS */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #ffffff;
+      overflow-x: hidden;
+    }
+
+    header {
+      padding: 2rem;
+      background-color: rgba(0, 0, 0, 0.85);
+      text-align: center;
+      border-bottom: 1px solid #444;
+      animation: fadeInTop 1.2s ease-in-out;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      color: #00e7ff;
+      text-shadow: 0 0 20px #00e7ff;
+    }
+
+    .intro {
+      max-width: 900px;
+      margin: 3rem auto 2rem;
+      text-align: center;
+      padding: 0 1.5rem;
+      animation: zoomIn 1.5s ease;
+    }
+
+    .intro h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: #00ffff;
+    }
+
+    .intro p {
+      font-size: 1.2rem;
+      color: #cccccc;
+    }
+
+    .section-divider {
+      width: 80px;
+      height: 4px;
+      background-color: #00e7ff;
+      margin: 2rem auto;
+      animation: pulse 2s infinite;
+    }
+
+    .subject-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+      padding: 3rem 2rem;
+      animation: fadeInUp 1.5s ease;
+    }
+
+    .subject-card {
+      background-color: rgba(255, 255, 255, 0.05);
+      padding: 2rem;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+      transition: all 0.4s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .subject-card::after {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, #00e7ff33, transparent 70%);
+      transform: rotate(45deg);
+      animation: rotateFlash 10s linear infinite;
+      z-index: 0;
+    }
+
+    .subject-card h3 {
+      position: relative;
+      font-size: 1.5rem;
+      color: #ffffff;
+      z-index: 1;
+    }
+
+    .subject-card a {
+      position: relative;
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.8rem 2rem;
+      border-radius: 50px;
+      background: linear-gradient(135deg, #00e7ff, #0070ff);
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1rem;
+      box-shadow: 0 0 16px rgba(0, 231, 255, 0.4);
+      transition: all 0.3s ease;
+      z-index: 1;
+    }
+
+    .subject-card a:hover {
+      background: white;
+      color: #0070ff;
+      transform: scale(1.08);
+    }
+
+    .info-section {
+      padding: 4rem 2rem;
+      max-width: 900px;
+      margin: auto;
+      text-align: left;
+      animation: slideUp 2s ease-in;
+    }
+
+    .info-section h2 {
+      font-size: 1.8rem;
+      color: #00e7ff;
+      margin-bottom: 1.5rem;
+    }
+
+    .info-section ul {
+      list-style: inside;
+      font-size: 1.1rem;
+      color: #cccccc;
+      line-height: 1.8;
+    }
+
+    footer {
+      margin-top: 5rem;
+      padding: 2rem;
+      background-color: rgba(0, 0, 0, 0.85);
+      font-size: 0.9rem;
+      text-align: center;
+      color: #aaa;
+    }
+
+    /* ANIMATIONS */
+    @keyframes fadeInTop {
+      from { opacity: 0; transform: translateY(-40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(60px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes zoomIn {
+      from { transform: scale(0.8); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    @keyframes rotateFlash {
+      0% { transform: rotate(0); }
+      100% { transform: rotate(360deg); }
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scaleX(1); }
+      50% { transform: scaleX(1.5); }
+    }
+
+    @media (max-width: 768px) {
+      header h1 { font-size: 2.2rem; }
+      .intro h2 { font-size: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Class 9 Subjects</h1>
+  </header>
+
+  <section class="intro">
+    <h2>Select a Subject</h2>
+    <p>Explore chapters & download Previous Year Question Papers from trusted CBSE resources. Simple, fast, and clean interface for students.</p>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <section class="subject-grid">
+    <div class="subject-card">
+      <h3>Mathematics</h3>
+      <a href="class9/class9_maths.html">Explore</a>
+    </div>
+    <div class="subject-card">
+      <h3>Science</h3>
+      <a href="class9/class9_science.html">Explore</a>
+    </div>
+    <div class="subject-card">
+      <h3>Social Science</h3>
+      <a href="class9/class9_sst.html">Explore</a>
+    </div>
+    <div class="subject-card">
+      <h3>English</h3>
+      <a href="class9/class9_english.html">Explore</a>
+    </div>
+    <div class="subject-card">
+      <h3>Hindi</h3>
+      <a href="class9/class9_hindi.html">Explore</a>
+    </div>
+  </section>
+
+  <section class="info-section">
+    <h2>CBSE Exam Instructions (Class 9)</h2>
+    <ul>
+      <li>Arrive 30 minutes before the exam time at the center.</li>
+      <li>Carry your school ID card and writing materials.</li>
+      <li>Do not carry any electronic gadgets inside the hall.</li>
+      <li>Fill in all the answer sheet details carefully.</li>
+      <li>Follow all instructions from the invigilator strictly.</li>
+    </ul>
+  </section>
+
+  <footer>
+    Designed by SP | All rights reserved © 2025 PYQ Hub
+  </footer>
+
+</body>
+</html>

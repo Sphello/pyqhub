@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PYQ Hub - Futuristic UI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap" rel="stylesheet" />
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Orbitron', sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #fff;
+      overflow-x: hidden;
+      animation: bodyFade 2s ease;
+    }
+
+    header {
+      padding: 2rem;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+      animation: slideInTop 1.5s ease-in-out;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      color: #00fff7;
+      text-shadow: 0 0 20px #00fff7;
+      animation: glow 2s ease-in-out infinite alternate;
+    }
+
+    .hero {
+      text-align: center;
+      margin-top: 5rem;
+      padding: 2rem;
+      animation: fadeInUp 2s ease-in-out;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      animation: bounce 2s infinite;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      max-width: 700px;
+      margin: 0 auto;
+      color: #ddd;
+      animation: fadeIn 4s ease-in;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+      margin-top: 4rem;
+    }
+
+    .buttons a {
+      text-decoration: none;
+      background: linear-gradient(45deg, #00e7ff, #0070ff);
+      padding: 1.2rem 2.5rem;
+      border-radius: 50px;
+      color: white;
+      font-weight: bold;
+      font-size: 1.2rem;
+      transition: 0.4s ease;
+      box-shadow: 0 0 25px #00e7ff;
+      animation: pulse 3s infinite;
+    }
+
+    .buttons a:hover {
+      background: #fff;
+      color: #0070ff;
+      transform: scale(1.1);
+      box-shadow: 0 0 30px #00e7ff;
+    }
+
+    footer {
+      margin-top: 6rem;
+      text-align: center;
+      padding: 2rem;
+      font-size: 1rem;
+      color: #aaa;
+      animation: fadeInUp 2s ease-in;
+    }
+
+    /* Keyframe Animations */
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #00fff7; }
+      to { text-shadow: 0 0 30px #00fff7, 0 0 40px #00f2ff; }
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes fadeInUp {
+      0% { opacity: 0; transform: translateY(40px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slideInTop {
+      0% { transform: translateY(-100px); opacity: 0; }
+      100% { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes bodyFade {
+      0% { background: #000; }
+      100% { background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); }
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+
+    @media (max-width: 768px) {
+      .buttons {
+        flex-direction: column;
+        gap: 1.2rem;
+      }
+
+      .buttons a {
+        width: 80%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🚀 PYQ Hub</h1>
+  </header>
+
+  <section class="hero">
+    <h2>Welcome to the Future of Learning</h2>
+    <p>Download NCERT Previous Year Questions for Classes 9–12, fast and free. Built with love for Gen-Z students ❤️</p>
+
+    <div class="buttons">
+      <a href="class9.html">🧮 Class 9</a>
+      <a href="class10.html">📘 Class 10</a>
+      <a href="class11.html">🧠 Class 11</a>
+      <a href="class12.html">🎓 Class 12</a>
+    </div>
+  </section>
+
+  <footer>
+    Created by SP | ⚡ Powered by HTML + Creativity | © 2025
+  </footer>
+
+</body>
+</html>
